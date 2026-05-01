@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Technology, Deterrence and the Battle Against Waste Crime
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en"><b>Technology, Deterrence and the Battle Against Waste Crime</b></div>
+  <div class="vi">(Công nghệ, sự răn đe và cuộc chiến chống tội phạm rác thải)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Illegal waste dumping is frequently dismissed as a local inconvenience; however, in practice it constitutes a highly organised and financially lucrative form of environmental crime.</div>
+  <div class="vi">(Việc đổ rác trái phép thường bị xem nhẹ như một sự bất tiện tại địa phương; tuy nhiên, trên thực tế, nó là một dạng tội phạm môi trường có tổ chức cao và mang lại lợi nhuận lớn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In England alone, such activity is estimated to cost the economy approximately £1 billion annually, while simultaneously imposing long-term ecological and social damage.</div>
+  <div class="vi">(Chỉ riêng ở Anh, hoạt động này được ước tính gây thiệt hại khoảng 1 tỷ bảng mỗi năm cho nền kinh tế, đồng thời gây ra những tổn hại lâu dài về môi trường và xã hội.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Against this backdrop, the government has announced the establishment of a 33-member drone unit intended to enhance the detection and investigation of unlicensed waste sites.</div>
+  <div class="vi">(Trong bối cảnh đó, chính phủ đã công bố thành lập một đơn vị drone gồm 33 thành viên nhằm tăng cường phát hiện và điều tra các bãi rác trái phép.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Far from being a symbolic gesture, this initiative represents a strategic shift towards a more assertive and technology-driven enforcement model.</div>
+  <div class="vi">(Đây không chỉ là một hành động mang tính biểu tượng, mà là sự chuyển hướng chiến lược sang mô hình thực thi quyết liệt và dựa trên công nghệ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The announcement coincided with the conviction of Varun Datta at Birmingham Crown Court.</div>
+  <div class="vi">(Thông báo này trùng với việc kết án Varun Datta tại Tòa án Birmingham Crown.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Datta orchestrated the illegal disposal of more than 4,000 tonnes of municipal waste across 16 sites, including protected land and a historic manor property.</div>
+  <div class="vi">(Datta đã dàn xếp việc đổ trái phép hơn 4.000 tấn rác thải đô thị tại 16 địa điểm, bao gồm cả khu đất được bảo vệ và một dinh thự lịch sử.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">By falsely declaring that the waste would be transported to a licensed facility near Sheffield, he redirected it to unauthorised locations nationwide.</div>
+  <div class="vi">(Bằng cách khai báo gian dối rằng rác sẽ được vận chuyển đến một cơ sở hợp pháp gần Sheffield, hắn đã chuyển hướng rác đến các địa điểm trái phép trên toàn quốc.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The court ordered him to repay over £1 million, reflecting the financial benefits derived from his activities, in addition to compensation and prosecution costs.</div>
+  <div class="vi">(Tòa án yêu cầu hắn hoàn trả hơn 1 triệu bảng, phản ánh lợi nhuận thu được từ hoạt động của mình, ngoài ra còn phải trả tiền bồi thường và chi phí tố tụng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This case therefore served as a practical illustration of the economic logic underpinning organised waste crime.</div>
+  <div class="vi">(Vì vậy, vụ án này là minh chứng thực tế cho logic kinh tế đứng sau tội phạm rác thải có tổ chức.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Although his custodial sentence was suspended, the substantial financial penalty was intended to undermine the economic incentives that often make waste crime attractive to organised groups.</div>
+  <div class="vi">(Mặc dù án tù của hắn bị hoãn, khoản phạt tài chính lớn nhằm làm suy yếu động lực kinh tế khiến loại tội phạm này hấp dẫn các tổ chức.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Central to the revised strategy is the expanded role of the Environment Agency, which now integrates advanced surveillance technologies into its investigative framework.</div>
+  <div class="vi">(Trung tâm của chiến lược mới là vai trò mở rộng của Cơ quan Môi trường, hiện đã tích hợp công nghệ giám sát tiên tiến vào hệ thống điều tra.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Several drones will be equipped with lidar systems capable of generating highly detailed topographical maps, enabling authorities to identify concealed or rapidly changing dumping sites.</div>
+  <div class="vi">(Một số drone sẽ được trang bị hệ thống lidar có khả năng tạo bản đồ địa hình chi tiết cao, giúp cơ quan chức năng xác định các bãi rác ẩn hoặc thay đổi nhanh.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Officials argue that such innovation is necessary because organised offenders have become increasingly adept at exploiting regulatory gaps and avoiding conventional inspections.</div>
+  <div class="vi">(Các quan chức cho rằng sự đổi mới này là cần thiết vì tội phạm có tổ chức ngày càng giỏi trong việc lợi dụng kẽ hở pháp lý và né tránh kiểm tra truyền thống.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In this sense, technological monitoring is presented not as an optional enhancement but as a proportionate response to evolving criminal methods.</div>
+  <div class="vi">(Theo nghĩa này, giám sát công nghệ không phải là lựa chọn bổ sung mà là phản ứng tương xứng với các phương thức tội phạm đang phát triển.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Nevertheless, questions remain regarding whether surveillance and financial penalties alone can deliver sustained deterrence.</div>
+  <div class="vi">(Tuy nhiên, vẫn còn nhiều câu hỏi liệu giám sát và phạt tiền có đủ để tạo ra sự răn đe lâu dài hay không.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Critics contend that suspended prison sentences may dilute the perceived severity of the offence, potentially weakening the overall message of zero tolerance.</div>
+  <div class="vi">(Những người chỉ trích cho rằng án tù treo có thể làm giảm mức độ nghiêm trọng của tội phạm trong nhận thức, từ đó làm suy yếu thông điệp “không khoan nhượng”.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Moreover, effective enforcement is resource-intensive and depends upon coordination between national regulators, local authorities and private landowners.</div>
+  <div class="vi">(Hơn nữa, việc thực thi hiệu quả đòi hỏi nhiều nguồn lực và phụ thuộc vào sự phối hợp giữa cơ quan quản lý quốc gia, chính quyền địa phương và chủ đất tư nhân.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Without consistent collaboration and long-term funding, even sophisticated technology may struggle to reverse entrenched patterns of illegal disposal.</div>
+  <div class="vi">(Nếu thiếu sự hợp tác nhất quán và nguồn tài trợ dài hạn, ngay cả công nghệ tiên tiến cũng khó có thể đảo ngược các mô hình đổ rác trái phép đã ăn sâu.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Ultimately, while drones and harsher penalties are unlikely to eradicate waste crime entirely, they signal an effort to recalibrate the balance of risk and reward that has historically favoured offenders.</div>
+  <div class="vi">(Cuối cùng, mặc dù drone và các hình phạt nghiêm khắc khó có thể xóa bỏ hoàn toàn tội phạm rác thải, chúng cho thấy nỗ lực điều chỉnh lại cán cân rủi ro và lợi ích vốn trước đây nghiêng về phía kẻ phạm tội.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">By combining technological precision with legal accountability, policymakers appear determined to demonstrate that environmental crime will no longer remain a low-risk, high-profit enterprise.</div>
+  <div class="vi">(Bằng cách kết hợp độ chính xác công nghệ với trách nhiệm pháp lý, các nhà hoạch định chính sách dường như quyết tâm chứng minh rằng tội phạm môi trường sẽ không còn là hoạt động rủi ro thấp, lợi nhuận cao nữa.)</div>
+
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
